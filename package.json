@@ -1,0 +1,37 @@
+{
+  "name": "carrier-invoice-audit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Audit parcel-carrier invoices against your contract rate card and report overcharges.",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "audit": "bun src/cli.ts",
+    "serve": "bun src/server.ts",
+    "db:check": "bun scripts/db-check.ts",
+    "demo": "bun scripts/demo.ts",
+    "demo:reset": "bun scripts/demo.ts --reset",
+    "demo:generate": "bun scripts/demo-generate.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "flag-icons": "^7",
+    "multer": "^2.0.0",
+    "pdfjs-dist": "^4",
+    "pg": "^8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.8"
+  }
+}

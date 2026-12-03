@@ -1,0 +1,6 @@
+tracking_id,ecommerce_id,return_method
+DEMO1,acme,DROP_OFF_POINT
+DEMO2,acme,DROP_OFF_POINT
+DEMO3,initech,DROP_OFF_POINT
+DEMO4,initech,DROP_OFF_POINT
+DEMO5,umbrella,HOME_PICK_UP

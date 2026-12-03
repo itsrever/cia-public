@@ -1,0 +1,9 @@
+Número de seguimiento,País del remitente,País del destinatario,Peso facturado,Unidad de medida de peso facturado,Código de clasificación de cargo,Cantidad neta,Nombre de la empresa del destinatario,Número de factura,Fecha de factura
+DEMO1,LU,ES,1.0,K,FRT,25.00,ACME SL,990001,46083.0
+DEMO1,,,,,FSC,5.00,ACME SL,,
+DEMO2,LU,ES,2.0,K,FRT,31.21,ACME SL,,
+DEMO3,LU,ES,1.0,K,FRT,24.00,INITECH SL,,
+DEMO3,LU,ES,1.0,K,FRT,-2.00,INITECH SL,,
+DEMO4,LU,ES,1.0,K,FRT,11.10,INITECH SL,,
+DEMO4,LU,ES,1.0,K,FRT,11.10,INITECH SL,,
+DEMO5,LU,ES,1.0,K,FRT,25.00,UMBRELLA SL,,

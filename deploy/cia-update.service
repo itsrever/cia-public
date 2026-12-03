@@ -1,0 +1,7 @@
+[Unit]
+Description=CIA auto-update (pull main, reinstall, restart if changed)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/cia/deploy/auto-update.sh

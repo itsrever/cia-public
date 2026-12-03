@@ -1,0 +1,570 @@
+Nº Factura;Fecha Factura;Nº Expedición;Servicio;País Origen;País Destino;Peso Declarado;Peso Facturado;Concepto;Importe;Moneda;Referencia Cliente
+SEUR-260930;30/09/2026;083100000270;Classic;España;Francia;1,69;1,69;Porte;10,20;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000270;Classic;España;Francia;1,69;1,69;Recargo combustible;1,25;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000271;SEUR 24;España;España;1;1;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000271;SEUR 24;España;España;1;1;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000272;SEUR 24;España;España;0,39;0,39;Porte;3,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000272;SEUR 24;España;España;0,39;0,39;Recargo combustible;0,47;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000273;SEUR 24;España;España;2,38;2,38;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000273;SEUR 24;España;España;2,38;2,38;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000274;Classic;España;Francia;5,02;6,66;Porte;15,90;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000274;Classic;España;Francia;5,02;6,66;Recargo combustible;1,95;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000275;SEUR 24;España;España;11,1;11,1;Porte;9,80;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000275;SEUR 24;España;España;11,1;11,1;Recargo combustible;1,20;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000276;SEUR 24;España;España;1,87;1,87;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000276;SEUR 24;España;España;1,87;1,87;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000277;SEUR 24;España;España;0,69;0,69;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000277;SEUR 24;España;España;0,69;0,69;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000278;SEUR 24;España;España;0,29;0,29;Porte;5,05;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000278;SEUR 24;España;España;0,29;0,29;Recargo combustible;0,62;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000279;SEUR 24;España;España;2,39;2,39;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000279;SEUR 24;España;España;2,39;2,39;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000280;SEUR 24;España;España;3,42;3,42;Porte;5,10;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000280;SEUR 24;España;España;3,42;3,42;Recargo combustible;0,62;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000281;SEUR 24;España;España;1,3;1,3;Porte;3,90;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000281;SEUR 24;España;España;1,3;1,3;Recargo combustible;0,48;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000282;Classic;España;Portugal;0,85;0,85;Porte;5,60;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000282;Classic;España;Portugal;0,85;0,85;Recargo combustible;0,69;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000283;SEUR 24;España;España;1,16;1,16;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000283;SEUR 24;España;España;1,16;1,16;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000284;SEUR 24;España;España;0,35;0,35;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000284;SEUR 24;España;España;0,35;0,35;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000285;SEUR 24;España;España;0,67;0,67;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000285;SEUR 24;España;España;0,67;0,67;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000286;SEUR 24;España;España;0,58;0,58;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000286;SEUR 24;España;España;0,58;0,58;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000287;SEUR 24;España;España;4,02;4,02;Porte;5,10;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000287;SEUR 24;España;España;4,02;4,02;Recargo combustible;0,62;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000288;Classic;España;Andorra;19,69;19,5;Porte;23,90;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000288;Classic;España;Andorra;19,69;19,5;Recargo combustible;2,93;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000289;SEUR 24;España;España;1,07;1,07;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000289;SEUR 24;España;España;1,07;1,07;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000290;SEUR 24;España;España;0,42;0,42;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000290;SEUR 24;España;España;0,42;0,42;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000291;Classic;España;Francia;0,39;0,39;Porte;8,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000291;Classic;España;Francia;0,39;0,39;Recargo combustible;1,09;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000291;Classic;España;Francia;0,39;0,39;Recargo entrega sábado;4,50;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000292;SEUR 24;España;España;4,28;4,28;Porte;5,10;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000292;SEUR 24;España;España;4,28;4,28;Recargo combustible;0,62;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000293;SEUR 24;España;España;5,32;5,32;Porte;6,90;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000293;SEUR 24;España;España;5,32;5,32;Recargo combustible;0,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000294;SEUR 24;España;España;1,96;1,96;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000294;SEUR 24;España;España;1,96;1,96;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000295;Classic;España;Italia;0,82;2,24;Porte;12,67;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000295;Classic;España;Italia;0,82;2,24;Recargo combustible;1,55;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000296;Classic;España;Portugal;0,63;3,07;Porte;7,40;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000296;Classic;España;Portugal;0,63;3,07;Recargo combustible;0,91;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000297;Classic;España;Italia;2,12;2,12;Porte;14,73;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000297;Classic;España;Italia;2,12;2,12;Recargo combustible;1,80;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000298;SEUR 24;España;España;2,84;2,84;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000298;SEUR 24;España;España;2,84;2,84;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000299;SEUR 24;España;España;2,35;2,35;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000299;SEUR 24;España;España;2,35;2,35;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000300;SEUR 24;España;España;1,22;1,22;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000300;SEUR 24;España;España;1,22;1,22;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000301;SEUR 24;España;España;1,75;1,75;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000301;SEUR 24;España;España;1,75;1,75;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000302;SEUR 24;España;España;5,76;5,76;Porte;6,90;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000302;SEUR 24;España;España;5,76;5,76;Recargo combustible;0,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000303;Classic;España;Portugal;5,68;5,68;Porte;9,60;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000303;Classic;España;Portugal;5,68;5,68;Recargo combustible;1,18;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000304;SEUR 24;España;España;2,26;2,26;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000304;SEUR 24;España;España;2,26;2,26;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000305;SEUR 24;España;España;1,25;1,25;Porte;5,56;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000305;SEUR 24;España;España;1,25;1,25;Recargo combustible;0,68;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000306;Classic;España;Italia;0,98;0,98;Porte;12,60;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000306;Classic;España;Italia;0,98;0,98;Recargo combustible;1,54;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000307;SEUR 24;España;España;0,79;0,79;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000307;SEUR 24;España;España;0,79;0,79;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000308;SEUR 24;España;España;2,28;2,28;Porte;5,49;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000308;SEUR 24;España;España;2,28;2,28;Recargo combustible;0,67;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000309;Classic;España;Francia;1,42;1,42;Porte;10,20;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000309;Classic;España;Francia;1,42;1,42;Recargo combustible;1,25;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000310;SEUR 24;España;España;1,83;3,48;Porte;5,10;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000310;SEUR 24;España;España;1,83;3,48;Recargo combustible;0,62;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000311;SEUR 24;España;España;4,7;4,7;Porte;5,10;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000311;SEUR 24;España;España;4,7;4,7;Recargo combustible;0,62;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000312;SEUR 24;España;España;0,6;1,87;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000312;SEUR 24;España;España;0,6;1,87;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000312;SEUR 24;España;España;0,6;1,87;Recargo entrega sábado;4,50;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000313;Classic;España;Portugal;1,43;1,43;Porte;6,30;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000313;Classic;España;Portugal;1,43;1,43;Recargo combustible;0,77;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000314;Classic;España;Italia;1,16;1,16;Porte;13,69;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000314;Classic;España;Italia;1,16;1,16;Recargo combustible;1,68;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000315;SEUR 24;España;España;0,47;0,47;Porte;3,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000315;SEUR 24;España;España;0,47;0,47;Recargo combustible;0,47;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000316;SEUR 24;España;España;0,32;0,32;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000316;SEUR 24;España;España;0,32;0,32;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000317;SEUR 24;España;España;1,94;1,94;Porte;4,35;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000317;SEUR 24;España;España;1,94;1,94;Recargo combustible;0,53;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000318;SEUR 24;España;España;0,73;1,87;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000318;SEUR 24;España;España;0,73;1,87;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000319;Classic;España;Portugal;4,74;4,74;Porte;7,40;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000319;Classic;España;Portugal;4,74;4,74;Recargo combustible;0,91;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000320;Classic;España;Portugal;9,23;9,23;Porte;9,60;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000320;Classic;España;Portugal;9,23;9,23;Recargo combustible;1,18;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000321;SEUR 24;España;España;0,41;0,41;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000321;SEUR 24;España;España;0,41;0,41;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000322;Classic;España;Portugal;0,37;0,37;Porte;5,60;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000322;Classic;España;Portugal;0,37;0,37;Recargo combustible;0,69;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000323;SEUR 24;España;España;2,84;2,84;Porte;4,04;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000323;SEUR 24;España;España;2,84;2,84;Recargo combustible;0,49;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000324;Classic;España;Andorra;0,76;0,76;Porte;9,50;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000324;Classic;España;Andorra;0,76;0,76;Recargo combustible;1,16;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000325;SEUR 24;España;España;1,84;1,84;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000325;SEUR 24;España;España;1,84;1,84;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000326;Classic;España;Portugal;0,21;0,21;Porte;5,60;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000326;Classic;España;Portugal;0,21;0,21;Recargo combustible;0,69;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000327;Classic;España;Portugal;1,56;1,56;Porte;6,30;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000327;Classic;España;Portugal;1,56;1,56;Recargo combustible;0,77;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000328;Classic;España;Italia;2,37;2,37;Porte;17,24;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000328;Classic;España;Italia;2,37;2,37;Recargo combustible;2,11;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000329;SEUR 24;España;España;0,53;0,53;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000329;SEUR 24;España;España;0,53;0,53;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000330;SEUR 24;España;España;0,7;0,7;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000330;SEUR 24;España;España;0,7;0,7;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000331;SEUR 24;España;España;1,65;1,65;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000331;SEUR 24;España;España;1,65;1,65;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000332;SEUR 24;España;España;0,27;0,27;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000332;SEUR 24;España;España;0,27;0,27;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000333;SEUR 24;España;España;0,89;0,89;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000333;SEUR 24;España;España;0,89;0,89;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000334;SEUR 24;España;España;3,71;3,71;Porte;5,10;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000334;SEUR 24;España;España;3,71;3,71;Recargo combustible;0,62;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000335;SEUR 24;España;España;1;1;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000335;SEUR 24;España;España;1;1;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000336;Classic;España;Portugal;3,33;3,33;Porte;7,40;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000336;Classic;España;Portugal;3,33;3,33;Recargo combustible;0,91;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000337;SEUR 24;España;España;0,92;0,92;Porte;4,28;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000337;SEUR 24;España;España;0,92;0,92;Recargo combustible;0,52;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000338;Classic;España;Portugal;0,57;0,57;Porte;5,60;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000338;Classic;España;Portugal;0,57;0,57;Recargo combustible;0,69;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000339;Classic;España;Portugal;2,9;2,9;Porte;6,30;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000339;Classic;España;Portugal;2,9;2,9;Recargo combustible;0,77;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000340;Classic;España;Francia;3,54;3,54;Porte;12,40;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000340;Classic;España;Francia;3,54;3,54;Recargo combustible;1,52;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000341;Classic;España;Italia;2,36;2,36;Porte;14,77;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000341;Classic;España;Italia;2,36;2,36;Recargo combustible;1,81;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000342;SEUR 24;España;España;0,65;0,65;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000342;SEUR 24;España;España;0,65;0,65;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000343;SEUR 24;España;España;0,21;1,8;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000343;SEUR 24;España;España;0,21;1,8;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000344;Classic;España;Italia;1,28;1,28;Porte;14,02;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000344;Classic;España;Italia;1,28;1,28;Recargo combustible;1,72;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000345;Classic;España;Italia;3,15;3,15;Porte;12,81;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000345;Classic;España;Italia;3,15;3,15;Recargo combustible;1,57;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000346;SEUR 24;España;España;0,7;1,3;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000346;SEUR 24;España;España;0,7;1,3;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000347;SEUR 24;España;España;0,45;0,45;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000347;SEUR 24;España;España;0,45;0,45;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000348;SEUR 24;España;España;9,79;9,79;Porte;8,10;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000348;SEUR 24;España;España;9,79;9,79;Recargo combustible;0,99;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000349;Classic;España;Italia;5,75;5,75;Porte;16,64;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000349;Classic;España;Italia;5,75;5,75;Recargo combustible;2,04;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000350;SEUR 24;España;España;1,93;1,93;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000350;SEUR 24;España;España;1,93;1,93;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000351;SEUR 24;España;España;13,55;13,55;Porte;9,80;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000351;SEUR 24;España;España;13,55;13,55;Recargo combustible;1,20;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000352;SEUR 24;España;España;0,28;0,28;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000352;SEUR 24;España;España;0,28;0,28;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000353;Classic;España;Italia;2,54;2,54;Porte;14,04;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000353;Classic;España;Italia;2,54;2,54;Recargo combustible;1,72;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000354;SEUR 24;España;España;0,97;0,97;Porte;4,70;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000354;SEUR 24;España;España;0,97;0,97;Recargo combustible;0,58;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000355;Classic;España;Portugal;2,18;2,18;Porte;6,30;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000355;Classic;España;Portugal;2,18;2,18;Recargo combustible;0,77;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000356;Classic;España;Portugal;1,01;1,01;Porte;6,30;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000356;Classic;España;Portugal;1,01;1,01;Recargo combustible;0,77;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000357;SEUR 24;España;España;0,23;0,23;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000357;SEUR 24;España;España;0,23;0,23;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000357;SEUR 24;España;España;0,23;0,23;Recargo zona remota;5,95;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000358;SEUR 24;España;España;0,89;0,89;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000358;SEUR 24;España;España;0,89;0,89;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000359;Classic;España;Portugal;1,43;1,43;Porte;6,30;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000359;Classic;España;Portugal;1,43;1,43;Recargo combustible;0,77;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000359;Classic;España;Portugal;1,43;1,43;Recargo zona remota;5,95;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000360;SEUR 24;España;España;2,09;2,09;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000360;SEUR 24;España;España;2,09;2,09;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000361;SEUR 24;España;España;3,49;3,49;Porte;5,10;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000361;SEUR 24;España;España;3,49;3,49;Recargo combustible;0,62;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000362;SEUR 24;España;España;3,25;3,25;Porte;5,10;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000362;SEUR 24;España;España;3,25;3,25;Recargo combustible;0,62;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000363;Classic;España;Portugal;10,97;10,97;Porte;13,90;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000363;Classic;España;Portugal;10,97;10,97;Recargo combustible;1,70;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000364;SEUR 24;España;España;0,97;2,52;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000364;SEUR 24;España;España;0,97;2,52;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000365;SEUR 24;España;España;0,9;0,9;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000365;SEUR 24;España;España;0,9;0,9;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000366;SEUR 24;España;España;2,7;2,7;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000366;SEUR 24;España;España;2,7;2,7;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000367;Classic;España;Francia;2,78;2,78;Porte;10,20;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000367;Classic;España;Francia;2,78;2,78;Recargo combustible;1,25;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000368;SEUR 24;España;España;1,59;1,59;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000368;SEUR 24;España;España;1,59;1,59;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000369;Classic;España;Portugal;1,1;1,1;Porte;6,30;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000369;Classic;España;Portugal;1,1;1,1;Recargo combustible;0,77;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000370;SEUR 24;España;España;0,43;0,43;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000370;SEUR 24;España;España;0,43;0,43;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000371;SEUR 24;España;España;9;9;Porte;6,90;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000371;SEUR 24;España;España;9;9;Recargo combustible;0,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000372;Classic;España;Portugal;2,53;2,53;Porte;6,30;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000372;Classic;España;Portugal;2,53;2,53;Recargo combustible;0,77;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000373;SEUR 24;España;España;1,22;1,22;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000373;SEUR 24;España;España;1,22;1,22;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000374;Classic;España;Francia;5,24;5,24;Porte;15,90;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000374;Classic;España;Francia;5,24;5,24;Recargo combustible;1,95;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000375;SEUR 24;España;España;7,91;7,91;Porte;6,90;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000375;SEUR 24;España;España;7,91;7,91;Recargo combustible;0,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000376;Classic;España;Portugal;1,53;1,53;Porte;6,30;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000376;Classic;España;Portugal;1,53;1,53;Recargo combustible;0,77;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000377;Classic;España;Francia;0,91;0,91;Porte;8,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000377;Classic;España;Francia;0,91;0,91;Recargo combustible;1,09;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000378;SEUR 24;España;España;5,89;5,89;Porte;6,90;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000378;SEUR 24;España;España;5,89;5,89;Recargo combustible;0,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000379;Classic;España;Portugal;2,29;2,29;Porte;8,65;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000379;Classic;España;Portugal;2,29;2,29;Recargo combustible;1,06;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000380;Classic;España;Francia;3,85;3,85;Porte;12,40;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000380;Classic;España;Francia;3,85;3,85;Recargo combustible;1,52;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000381;SEUR 24;España;España;2,12;2,12;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000381;SEUR 24;España;España;2,12;2,12;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000382;Classic;España;Francia;2,35;2,35;Porte;10,20;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000382;Classic;España;Francia;2,35;2,35;Recargo combustible;1,25;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000383;SEUR 24;España;España;0,5;0,5;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000383;SEUR 24;España;España;0,5;0,5;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000384;Classic;España;Francia;1,62;1,62;Porte;10,20;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000384;Classic;España;Francia;1,62;1,62;Recargo combustible;1,25;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000385;SEUR 24;España;España;0,95;0,95;Porte;3,85;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000385;SEUR 24;España;España;0,95;0,95;Recargo combustible;0,47;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000386;Classic;España;Francia;2,58;2,58;Porte;10,20;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000386;Classic;España;Francia;2,58;2,58;Recargo combustible;1,25;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000387;SEUR 24;España;España;0,96;0,96;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000387;SEUR 24;España;España;0,96;0,96;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000388;Classic;España;Francia;27,07;19,5;Porte;22,50;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000388;Classic;España;Francia;27,07;19,5;Recargo combustible;2,76;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000389;Classic;España;Italia;2,18;2,18;Porte;11,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000389;Classic;España;Italia;2,18;2,18;Recargo combustible;1,41;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000389;Classic;España;Italia;2,18;2,18;Recargo entrega sábado;4,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000390;Classic;España;Francia;0,46;0,46;Porte;8,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000390;Classic;España;Francia;0,46;0,46;Recargo combustible;1,09;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000391;Classic;España;Portugal;0,29;0,29;Porte;6,75;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000391;Classic;España;Portugal;0,29;0,29;Recargo combustible;0,83;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000392;SEUR 24;España;España;4,15;4,15;Porte;5,10;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000392;SEUR 24;España;España;4,15;4,15;Recargo combustible;0,62;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000393;SEUR 24;España;España;4,65;4,65;Porte;5,10;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000393;SEUR 24;España;España;4,65;4,65;Recargo combustible;0,62;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000394;SEUR 24;España;España;1,13;1,13;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000394;SEUR 24;España;España;1,13;1,13;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000395;SEUR 24;España;España;0,26;0,26;Porte;5,37;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000395;SEUR 24;España;España;0,26;0,26;Recargo combustible;0,66;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000396;Classic;España;Portugal;1,94;1,94;Porte;6,30;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000396;Classic;España;Portugal;1,94;1,94;Recargo combustible;0,77;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000397;Classic;España;Portugal;0,53;0,53;Porte;7,04;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000397;Classic;España;Portugal;0,53;0,53;Recargo combustible;0,86;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000398;SEUR 24;España;España;0,36;0,36;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000398;SEUR 24;España;España;0,36;0,36;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000399;Classic;España;Francia;19,98;19,5;Porte;22,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000399;Classic;España;Francia;19,98;19,5;Recargo combustible;2,76;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000400;Classic;España;Italia;11,02;11,02;Porte;12,75;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000400;Classic;España;Italia;11,02;11,02;Recargo combustible;1,56;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000401;Classic;España;Italia;0,87;0,87;Porte;12,06;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000401;Classic;España;Italia;0,87;0,87;Recargo combustible;1,48;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000402;SEUR 24;España;España;0,68;0,68;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000402;SEUR 24;España;España;0,68;0,68;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000403;SEUR 24;España;España;0,48;0,48;Porte;4,44;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000403;SEUR 24;España;España;0,48;0,48;Recargo combustible;0,54;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000404;Classic;España;Francia;2,22;4,39;Porte;16,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000404;Classic;España;Francia;2,22;4,39;Recargo combustible;2,02;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000405;SEUR 24;España;España;0,86;0,86;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000405;SEUR 24;España;España;0,86;0,86;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000405;SEUR 24;España;España;0,86;0,86;Abono incidencia;-3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000406;SEUR 24;España;España;0,62;0,62;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000406;SEUR 24;España;España;0,62;0,62;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000406;SEUR 24;España;España;0,62;0,62;Abono incidencia;-3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000407;Classic;España;Francia;12,24;12,24;Porte;22,50;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000407;Classic;España;Francia;12,24;12,24;Recargo combustible;2,76;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000408;Classic;España;Portugal;2,14;2,14;Porte;6,30;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000408;Classic;España;Portugal;2,14;2,14;Recargo combustible;0,77;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000409;Classic;España;Italia;4,51;4,51;Porte;18,00;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000409;Classic;España;Italia;4,51;4,51;Recargo combustible;2,20;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000410;SEUR 24;España;España;0,51;0,51;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000410;SEUR 24;España;España;0,51;0,51;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000411;SEUR 24;España;España;3,15;3,15;Porte;5,10;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000411;SEUR 24;España;España;3,15;3,15;Recargo combustible;0,62;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000412;SEUR 24;España;España;1,17;1,17;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000412;SEUR 24;España;España;1,17;1,17;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000413;SEUR 24;España;España;0,63;0,63;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000413;SEUR 24;España;España;0,63;0,63;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000414;SEUR 24;España;España;1,22;1,22;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000414;SEUR 24;España;España;1,22;1,22;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000415;SEUR 24;España;España;2,43;2,43;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000415;SEUR 24;España;España;2,43;2,43;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000416;SEUR 24;España;España;1,7;1,7;Porte;5,88;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000416;SEUR 24;España;España;1,7;1,7;Recargo combustible;0,72;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000417;SEUR 24;España;España;0,33;0,33;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000417;SEUR 24;España;España;0,33;0,33;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000418;SEUR 24;España;España;2,48;2,48;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000418;SEUR 24;España;España;2,48;2,48;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000419;SEUR 24;España;España;1,45;1,45;Porte;4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000419;SEUR 24;España;España;1,45;1,45;Recargo combustible;0,53;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000420;SEUR 24;España;España;8,34;8,34;Porte;6,90;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000420;SEUR 24;España;España;8,34;8,34;Recargo combustible;0,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000420;SEUR 24;España;España;8,34;8,34;Recargo entrega sábado;4,50;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000421;SEUR 24;España;España;4,21;4,21;Porte;5,10;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000421;SEUR 24;España;España;4,21;4,21;Recargo combustible;0,62;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000422;SEUR 24;España;España;1,44;1,44;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000422;SEUR 24;España;España;1,44;1,44;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000423;Classic;España;Portugal;0,7;0,7;Porte;5,60;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000423;Classic;España;Portugal;0,7;0,7;Recargo combustible;0,69;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000424;SEUR 24;España;España;2,2;2,2;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000424;SEUR 24;España;España;2,2;2,2;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000425;SEUR 24;España;España;2,37;2,37;Porte;4,35;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000425;SEUR 24;España;España;2,37;2,37;Recargo combustible;0,53;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000426;Classic;España;Portugal;1;2,78;Porte;6,30;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000426;Classic;España;Portugal;1;2,78;Recargo combustible;0,77;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000427;SEUR 24;España;España;0,65;0,65;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000427;SEUR 24;España;España;0,65;0,65;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000428;SEUR 24;España;España;0,3;0,3;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000428;SEUR 24;España;España;0,3;0,3;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000429;SEUR 24;España;España;0,26;0,26;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000429;SEUR 24;España;España;0,26;0,26;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000430;SEUR 24;España;España;4,14;4,14;Porte;5,10;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000430;SEUR 24;España;España;4,14;4,14;Recargo combustible;0,62;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000431;SEUR 24;España;España;2,5;2,5;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000431;SEUR 24;España;España;2,5;2,5;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000432;SEUR 24;España;España;9,99;9,99;Porte;6,90;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000432;SEUR 24;España;España;9,99;9,99;Recargo combustible;0,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000433;SEUR 24;España;España;0,42;0,42;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000433;SEUR 24;España;España;0,42;0,42;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000434;SEUR 24;España;España;13,19;13,19;Porte;9,80;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000434;SEUR 24;España;España;13,19;13,19;Recargo combustible;1,20;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000435;SEUR 24;España;España;0,88;0,88;Porte;3,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000435;SEUR 24;España;España;0,88;0,88;Recargo combustible;0,47;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000436;Classic;España;Italia;1,57;1,57;Porte;11,04;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000436;Classic;España;Italia;1,57;1,57;Recargo combustible;1,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000437;SEUR 24;España;España;24,78;26,85;Porte;26,00;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000437;SEUR 24;España;España;24,78;26,85;Recargo combustible;3,18;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000437;SEUR 24;España;España;24,78;26,85;Recargo entrega sábado;4,50;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000438;SEUR 24;España;España;0,95;0,95;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000438;SEUR 24;España;España;0,95;0,95;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000439;Classic;España;Portugal;1,71;1,71;Porte;6,30;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000439;Classic;España;Portugal;1,71;1,71;Recargo combustible;0,77;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000440;SEUR 24;España;España;2,55;2,55;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000440;SEUR 24;España;España;2,55;2,55;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000441;Classic;España;Portugal;0,99;0,99;Porte;5,60;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000441;Classic;España;Portugal;0,99;0,99;Recargo combustible;0,69;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000442;Classic;España;Portugal;2,37;2,37;Porte;6,30;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000442;Classic;España;Portugal;2,37;2,37;Recargo combustible;0,77;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000443;SEUR 24;España;España;5,01;5,01;Porte;6,90;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000443;SEUR 24;España;España;5,01;5,01;Recargo combustible;0,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000444;Classic;España;Portugal;0,28;1,71;Porte;6,30;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000444;Classic;España;Portugal;0,28;1,71;Recargo combustible;0,77;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000445;Classic;España;Italia;0,39;0,39;Porte;15,89;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000445;Classic;España;Italia;0,39;0,39;Recargo combustible;1,95;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000446;SEUR 24;España;España;0,34;0,34;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000446;SEUR 24;España;España;0,34;0,34;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000447;Classic;España;Francia;0,37;0,37;Porte;11,80;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000447;Classic;España;Francia;0,37;0,37;Recargo combustible;1,45;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000448;SEUR 24;España;España;1,21;1,21;Porte;5,00;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000448;SEUR 24;España;España;1,21;1,21;Recargo combustible;0,61;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000449;SEUR 24;España;España;0,51;0,51;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000449;SEUR 24;España;España;0,51;0,51;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000450;SEUR 24;España;España;0,52;0,52;Porte;3,85;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000450;SEUR 24;España;España;0,52;0,52;Recargo combustible;0,47;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000450;SEUR 24;España;España;0,52;0,52;Recargo zona remota;5,95;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000451;SEUR 24;España;España;1,81;1,81;Porte;4,35;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000451;SEUR 24;España;España;1,81;1,81;Recargo combustible;0,53;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000451;SEUR 24;España;España;1,81;1,81;Recargo entrega sábado;4,50;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000452;SEUR 24;España;España;1,87;1,87;Porte;4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000452;SEUR 24;España;España;1,87;1,87;Recargo combustible;0,53;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000453;Classic;España;Francia;5,59;5,59;Porte;15,90;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000453;Classic;España;Francia;5,59;5,59;Recargo combustible;1,95;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000454;Classic;España;Portugal;0,99;0,99;Porte;5,60;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000454;Classic;España;Portugal;0,99;0,99;Recargo combustible;0,69;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000455;SEUR 24;España;España;1,71;1,71;Porte;4,35;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000455;SEUR 24;España;España;1,71;1,71;Recargo combustible;0,53;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000456;SEUR 24;España;España;0,5;0,5;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000456;SEUR 24;España;España;0,5;0,5;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000457;Classic;España;Francia;0,24;0,24;Porte;8,90;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000457;Classic;España;Francia;0,24;0,24;Recargo combustible;1,09;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000458;Classic;España;Portugal;0,52;0,52;Porte;5,60;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000458;Classic;España;Portugal;0,52;0,52;Recargo combustible;0,69;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000459;Classic;España;Francia;4,19;4,19;Porte;12,40;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000459;Classic;España;Francia;4,19;4,19;Recargo combustible;1,52;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000460;SEUR 24;España;España;4,04;4,04;Porte;5,10;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000460;SEUR 24;España;España;4,04;4,04;Recargo combustible;0,62;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000461;SEUR 24;España;España;21,52;19,5;Porte;9,80;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000461;SEUR 24;España;España;21,52;19,5;Recargo combustible;1,20;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000462;SEUR 24;España;España;0,57;0,57;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000462;SEUR 24;España;España;0,57;0,57;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000463;Classic;España;Portugal;1,68;1,68;Porte;6,30;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000463;Classic;España;Portugal;1,68;1,68;Recargo combustible;0,77;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000464;SEUR 24;España;España;2,14;2,14;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000464;SEUR 24;España;España;2,14;2,14;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000465;Classic;España;Francia;18,99;18,99;Porte;22,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000465;Classic;España;Francia;18,99;18,99;Recargo combustible;2,76;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000465;Classic;España;Francia;18,99;18,99;Abono incidencia;-22,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000466;SEUR 24;España;España;0,41;0,41;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000466;SEUR 24;España;España;0,41;0,41;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000467;SEUR 24;España;España;4,99;4,99;Porte;4,50;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000467;SEUR 24;España;España;4,99;4,99;Recargo combustible;0,55;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000468;SEUR 24;España;España;0,96;0,96;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000468;SEUR 24;España;España;0,96;0,96;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000468;SEUR 24;España;España;0,96;0,96;Abono incidencia;-3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000469;SEUR 24;España;España;2,13;2,13;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000469;SEUR 24;España;España;2,13;2,13;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000470;Classic;España;Portugal;1,13;1,13;Porte;6,30;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000470;Classic;España;Portugal;1,13;1,13;Recargo combustible;0,77;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000471;SEUR 24;España;España;0,93;0,93;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000471;SEUR 24;España;España;0,93;0,93;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000471;SEUR 24;España;España;0,93;0,93;Recargo entrega sábado;4,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000472;SEUR 24;España;España;0,97;0,97;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000472;SEUR 24;España;España;0,97;0,97;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000473;SEUR 24;España;España;4,14;4,14;Porte;6,97;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000473;SEUR 24;España;España;4,14;4,14;Recargo combustible;0,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000474;Classic;España;Portugal;1,37;1,37;Porte;6,30;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000474;Classic;España;Portugal;1,37;1,37;Recargo combustible;0,77;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000475;SEUR 24;España;España;5,62;5,62;Porte;6,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000475;SEUR 24;España;España;5,62;5,62;Recargo combustible;0,85;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000476;Classic;España;Italia;0,4;0,4;Porte;15,66;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000476;Classic;España;Italia;0,4;0,4;Recargo combustible;1,92;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000477;SEUR 24;España;España;0,26;0,26;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000477;SEUR 24;España;España;0,26;0,26;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000478;SEUR 24;España;España;1,82;1,82;Porte;4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000478;SEUR 24;España;España;1,82;1,82;Recargo combustible;0,53;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000479;SEUR 24;España;España;1,8;1,8;Porte;4,35;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000479;SEUR 24;España;España;1,8;1,8;Recargo combustible;0,53;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000480;SEUR 24;España;España;0,87;0,87;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000480;SEUR 24;España;España;0,87;0,87;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000481;SEUR 24;España;España;0,49;0,49;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000481;SEUR 24;España;España;0,49;0,49;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000482;SEUR 24;España;España;0,29;0,29;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000482;SEUR 24;España;España;0,29;0,29;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000483;SEUR 24;España;España;0,89;0,89;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000483;SEUR 24;España;España;0,89;0,89;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000483;SEUR 24;España;España;0,89;0,89;Abono incidencia;-3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000484;SEUR 24;España;España;5,33;5,33;Porte;6,90;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000484;SEUR 24;España;España;5,33;5,33;Recargo combustible;0,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000485;SEUR 24;España;España;0,88;0,88;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000485;SEUR 24;España;España;0,88;0,88;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000486;SEUR 24;España;España;7,36;7,36;Porte;8,89;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000486;SEUR 24;España;España;7,36;7,36;Recargo combustible;1,09;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000487;SEUR 24;España;España;1,91;1,91;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000487;SEUR 24;España;España;1,91;1,91;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000488;SEUR 24;España;España;0,23;0,23;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000488;SEUR 24;España;España;0,23;0,23;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000489;SEUR 24;España;España;0,44;0,44;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000489;SEUR 24;España;España;0,44;0,44;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000490;SEUR 24;España;España;3,85;3,85;Porte;6,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000490;SEUR 24;España;España;3,85;3,85;Recargo combustible;0,80;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000491;SEUR 24;España;España;0,7;0,7;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000491;SEUR 24;España;España;0,7;0,7;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000492;Classic;España;Portugal;0,35;0,35;Porte;5,60;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000492;Classic;España;Portugal;0,35;0,35;Recargo combustible;0,69;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000492;Classic;España;Portugal;0,35;0,35;Recargo zona remota;5,95;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000493;Classic;España;Portugal;0,49;0,49;Porte;5,60;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000493;Classic;España;Portugal;0,49;0,49;Recargo combustible;0,69;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000494;Classic;España;Francia;11,14;11,14;Porte;22,50;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000494;Classic;España;Francia;11,14;11,14;Recargo combustible;2,76;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000495;SEUR 24;España;España;2,06;2,06;Porte;4,35;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000495;SEUR 24;España;España;2,06;2,06;Recargo combustible;0,53;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000496;SEUR 24;España;España;13,01;14,99;Porte;9,80;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000496;SEUR 24;España;España;13,01;14,99;Recargo combustible;1,20;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000496;SEUR 24;España;España;13,01;14,99;Recargo entrega sábado;4,50;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000497;SEUR 24;España;España;2,54;2,54;Porte;4,83;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000497;SEUR 24;España;España;2,54;2,54;Recargo combustible;0,59;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000498;SEUR 24;España;España;1,53;1,53;Porte;4,35;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000498;SEUR 24;España;España;1,53;1,53;Recargo combustible;0,53;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000499;Classic;España;Portugal;0,79;0,79;Porte;5,60;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000499;Classic;España;Portugal;0,79;0,79;Recargo combustible;0,69;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000500;SEUR 24;España;España;1,27;1,27;Porte;4,75;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000500;SEUR 24;España;España;1,27;1,27;Recargo combustible;0,58;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000501;SEUR 24;España;España;2,04;2,04;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000501;SEUR 24;España;España;2,04;2,04;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000501;SEUR 24;España;España;2,04;2,04;Recargo entrega sábado;4,50;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000502;SEUR 24;España;España;0,94;0,94;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000502;SEUR 24;España;España;0,94;0,94;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000503;Classic;España;Francia;5,66;5,66;Porte;15,90;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000503;Classic;España;Francia;5,66;5,66;Recargo combustible;1,95;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000504;Classic;España;Portugal;19,43;19,43;Porte;13,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000504;Classic;España;Portugal;19,43;19,43;Recargo combustible;1,70;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000505;SEUR 24;España;España;2,09;2,09;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000505;SEUR 24;España;España;2,09;2,09;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000506;SEUR 24;España;España;5,27;5,27;Porte;6,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000506;SEUR 24;España;España;5,27;5,27;Recargo combustible;0,85;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000507;SEUR 24;España;España;2,62;2,62;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000507;SEUR 24;España;España;2,62;2,62;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000508;SEUR 24;España;España;0,78;0,78;Porte;3,85;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000508;SEUR 24;España;España;0,78;0,78;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000509;SEUR 24;España;España;0,38;0,38;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000509;SEUR 24;España;España;0,38;0,38;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000510;Classic;España;Andorra;1,09;1,09;Porte;10,90;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000510;Classic;España;Andorra;1,09;1,09;Recargo combustible;1,34;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000511;SEUR 24;España;España;0,36;0,36;Porte;3,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000511;SEUR 24;España;España;0,36;0,36;Recargo combustible;0,47;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000512;SEUR 24;España;España;1,34;1,34;Porte;4,35;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000512;SEUR 24;España;España;1,34;1,34;Recargo combustible;0,53;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000513;SEUR 24;España;España;1,13;1,13;Porte;5,51;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000513;SEUR 24;España;España;1,13;1,13;Recargo combustible;0,67;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000514;SEUR 24;España;España;11,96;11,96;Porte;9,80;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000514;SEUR 24;España;España;11,96;11,96;Recargo combustible;1,20;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000515;SEUR 24;España;España;4,01;4,01;Porte;5,10;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000515;SEUR 24;España;España;4,01;4,01;Recargo combustible;0,62;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000516;SEUR 24;España;España;2,49;2,49;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000516;SEUR 24;España;España;2,49;2,49;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000517;SEUR 24;España;España;1,07;1,07;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000517;SEUR 24;España;España;1,07;1,07;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000518;SEUR 24;España;España;0,69;0,69;Porte;3,85;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000518;SEUR 24;España;España;0,69;0,69;Recargo combustible;0,47;EUR;Olivo Gourmet
+SEUR-260930;30/09/2026;083100000519;SEUR 24;España;España;1,35;1,35;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000519;SEUR 24;España;España;1,35;1,35;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000520;SEUR 24;España;España;2,16;2,16;Porte;4,35;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000520;SEUR 24;España;España;2,16;2,16;Recargo combustible;0,53;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000521;SEUR 24;España;España;5,41;5,41;Porte;6,90;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000521;SEUR 24;España;España;5,41;5,41;Recargo combustible;0,85;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000522;SEUR 24;España;España;0,35;0,35;Porte;3,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000522;SEUR 24;España;España;0,35;0,35;Recargo combustible;0,47;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000523;SEUR 24;España;España;0,72;0,72;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000523;SEUR 24;España;España;0,72;0,72;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000524;SEUR 24;España;España;0,82;0,82;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000524;SEUR 24;España;España;0,82;0,82;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000525;SEUR 24;España;España;5,2;5,2;Porte;6,90;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000525;SEUR 24;España;España;5,2;5,2;Recargo combustible;0,85;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000525;SEUR 24;España;España;5,2;5,2;Recargo entrega sábado;4,50;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000526;SEUR 24;España;España;1,68;1,68;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000526;SEUR 24;España;España;1,68;1,68;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000527;SEUR 24;España;España;1,75;1,75;Porte;5,02;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000527;SEUR 24;España;España;1,75;1,75;Recargo combustible;0,61;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000528;SEUR 24;España;España;1,65;1,65;Porte;4,35;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000528;SEUR 24;España;España;1,65;1,65;Recargo combustible;0,53;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000529;SEUR 24;España;España;5,69;5,69;Porte;6,90;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000529;SEUR 24;España;España;5,69;5,69;Recargo combustible;0,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000530;Classic;España;Francia;1,12;1,12;Porte;10,20;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000530;Classic;España;Francia;1,12;1,12;Recargo combustible;1,25;EUR;Pixel Gear
+SEUR-260930;30/09/2026;083100000531;SEUR 24;España;España;0,63;0,63;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000531;SEUR 24;España;España;0,63;0,63;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000532;SEUR 24;España;España;2,6;2,6;Porte;4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000532;SEUR 24;España;España;2,6;2,6;Recargo combustible;0,53;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000533;SEUR 24;España;España;1,1;1,1;Porte;3,79;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000533;SEUR 24;España;España;1,1;1,1;Recargo combustible;0,46;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000534;SEUR 24;España;España;0,74;0,74;Porte;3,85;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000534;SEUR 24;España;España;0,74;0,74;Recargo combustible;0,47;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000535;Classic;España;Francia;0,76;0,76;Porte;8,90;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000535;Classic;España;Francia;0,76;0,76;Recargo combustible;1,09;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000536;SEUR 24;España;España;0,43;0,43;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000536;SEUR 24;España;España;0,43;0,43;Recargo combustible;0,47;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000537;SEUR 24;España;España;1,94;1,94;Porte;4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000537;SEUR 24;España;España;1,94;1,94;Recargo combustible;0,53;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000537;SEUR 24;España;España;1,94;1,94;Abono incidencia;-4,35;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000538;SEUR 24;España;España;1,41;1,41;Porte;3,83;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000538;SEUR 24;España;España;1,41;1,41;Recargo combustible;0,47;EUR;Kaia Sports
+SEUR-260930;30/09/2026;083100000539;Classic;España;Portugal;2,88;2,88;Porte;6,30;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000539;Classic;España;Portugal;2,88;2,88;Recargo combustible;0,77;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000539;Classic;España;Portugal;2,88;2,88;Recargo zona remota;5,95;EUR;Lumen Living
+SEUR-260930;30/09/2026;083100000540;SEUR 24;España;España;0,75;0,75;Porte;3,85;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000540;SEUR 24;España;España;0,75;0,75;Recargo combustible;0,47;EUR;Bravo Kids
+SEUR-260930;30/09/2026;083100000541;SEUR 24;España;España;2,52;2,52;Porte;4,35;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000541;SEUR 24;España;España;2,52;2,52;Recargo combustible;0,53;EUR;Nordic Threads
+SEUR-260930;30/09/2026;083100000542;SEUR 24;España;España;0,39;0,39;Porte;3,85;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000542;SEUR 24;España;España;0,39;0,39;Recargo combustible;0,47;EUR;Atelier Rosa
+SEUR-260930;30/09/2026;083100000543;SEUR 24;España;España;0,36;0,36;Porte;3,85;EUR;Verde Cosmetics
+SEUR-260930;30/09/2026;083100000543;SEUR 24;España;España;0,36;0,36;Recargo combustible;0,47;EUR;Verde Cosmetics

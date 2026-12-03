@@ -1,0 +1,4 @@
+origin,destination,carrier,method,kg,logistics_cost
+LU,ES,ups,DROP_OFF_POINT,1,2120
+LU,ES,ups,DROP_OFF_POINT,2,3121
+LU,ES,ups,HOME_PICK_UP,1,2475

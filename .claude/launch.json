@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cia",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "serve"],
+      "port": 3000
+    },
+    {
+      "name": "cia-demo",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "RATES_DB_HOST= RATES_DB_URL= PORT=$PORT bun src/server.ts"],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}

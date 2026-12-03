@@ -1,0 +1,30 @@
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# node
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+
+# data / fixtures (don't commit real invoices or DB dumps)
+*.xlsx
+*.pdf
+*.PDF
+/data/
+/fixtures/private/
+
+# Licensed fonts (Roobert) are not distributed with the repository. Drop the
+# .otf files here if you hold a licence; the UI falls back to the system font.
+/public/fonts/
+
+# Ingested revenue dataset (large; business data)
+data/

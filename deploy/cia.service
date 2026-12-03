@@ -1,0 +1,17 @@
+[Unit]
+Description=Carrier Invoice Audit (CIA)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cia
+WorkingDirectory=/opt/cia
+# bun auto-loads /opt/cia/.env; keep secrets there (chmod 600), NOT in this unit
+EnvironmentFile=/opt/cia/.env
+ExecStart=/home/cia/.bun/bin/bun run serve
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
